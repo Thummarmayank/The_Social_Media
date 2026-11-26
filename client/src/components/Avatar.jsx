@@ -1,0 +1,1 @@
+export default function Avatar({ user, size = 'md' }) { return user?.avatar ? <img className={`avatar ${size}`} src={user.avatar} alt="" /> : <span className={`avatar ${size} avatar-fallback`}>{(user?.displayName || user?.username || '?')[0].toUpperCase()}</span> }

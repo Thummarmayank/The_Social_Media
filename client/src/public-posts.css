@@ -1,0 +1,36 @@
+.visibility-options { border:1px solid var(--line); border-radius:12px; padding:14px; display:grid; gap:10px; margin:0 }
+.visibility-options legend { color:var(--text); font-size:.9rem; font-weight:700; padding:0 5px }
+.visibility-options label { display:flex; align-items:flex-start; gap:10px; cursor:pointer; color:var(--text) }
+.visibility-options input { width:18px; height:18px; margin:2px 0 0; accent-color:var(--accent); flex:none }
+.visibility-options b { display:block; font-size:.88rem }
+.visibility-options small { margin-top:2px; line-height:1.35 }
+.upload-card label>small,.keyword-form small { line-height:1.4 }
+.keyword-form { display:grid; gap:15px }
+.keyword-form .primary { justify-self:start }
+.public-intro { color:var(--muted); line-height:1.5; font-size:.9rem; margin:-12px 0 22px }
+.public-intro a { color:var(--accent); font-weight:700 }
+.post-keywords { display:flex; flex-wrap:wrap; gap:8px; padding:0 16px 12px; color:var(--accent); font-size:.8rem; font-weight:600 }
+.post-keywords span { background:var(--accent-soft); border-radius:100px; padding:4px 8px }
+.image-placeholder { display:grid; place-items:center; min-height:220px; color:var(--muted); background:var(--line); font-size:.85rem }
+.profile-grid .image-placeholder { min-height:0; aspect-ratio:1 }
+.profile-post { position:relative; aspect-ratio:1; overflow:hidden; background:var(--line) }
+.profile-post img { width:100%; height:100%; object-fit:cover }
+.profile-post span { position:absolute; left:8px; bottom:8px; color:#fff; background:rgba(25,25,36,.7); border-radius:20px; padding:3px 8px; font-size:.7rem; font-weight:700 }
+.profile-feed { max-width:625px }
+.post-owner-actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:flex-end }
+.post-owner-actions .icon-button,.post-publish-button { display:inline-flex; align-items:center; gap:4px; width:auto; font-size:.78rem; font-weight:700; white-space:nowrap }
+.post-owner-actions .icon-button { color:var(--danger) }
+.post-publish-button { border:0; border-radius:8px; padding:6px 8px; color:var(--accent); background:var(--accent-soft) }
+.post-section-title { font:700 1.2rem "Playfair Display",serif; margin:18px 0 14px }
+.section-empty { color:var(--muted); margin:0 0 24px; line-height:1.5 }
+.section-empty a { color:var(--accent); font-weight:700 }
+.explore-grid .image-placeholder { min-height:0; height:100%; aspect-ratio:1; padding:8px; text-align:center }
+.show-comments { border:0; background:none; color:var(--muted); padding:0 16px 9px; font-size:.82rem; font-weight:700 }
+.show-comments:hover { color:var(--accent) }
+.image-placeholder button { border:0; background:transparent; color:var(--accent); font-weight:700; padding:5px; }
+.post-success { color:#229466; padding:0 16px 10px; font-size:.82rem }
+.explore-grid span { align-content:end; gap:3px; padding:12px; background:linear-gradient(transparent 45%,rgba(20,20,28,.72)); font-size:.8rem; text-align:center }
+.explore-grid span b { overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+@media (max-width:580px) { .explore-grid span { opacity:1; padding:7px; font-size:.7rem } }
+@media (max-width:580px) { .post-owner-actions .icon-button,.post-publish-button { font-size:.72rem } .post-head { flex-wrap:wrap } }
+@media (max-width:580px) { .mobile-nav a { padding:6px }.mobile-nav svg { width:21px; height:21px }.public-intro { margin-top:-8px } }
